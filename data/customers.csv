@@ -1,0 +1,8 @@
+customer_id,name,city,salary,last_updated
+1,Zaid,Pune,50000,2026-06-01
+2,Ali,Mumbai,60000,2026-06-02
+3,,Delhi,55000,2026-06-03
+4,Rahul,Pune,,2026-06-04
+5,Sara,Mumbai,65000,2026-06-05
+6,Ayaan,Hyderabad,80000,2026-06-06
+7,Zaid,Pune,50000,2026-06-01
